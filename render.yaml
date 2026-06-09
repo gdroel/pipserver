@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: pipserver
+    runtime: python
+    plan: free
+    startCommand: python3 server.py
+    healthCheckPath: /
